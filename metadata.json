@@ -1,0 +1,6 @@
+{
+  "name": "Ashenhollow",
+  "description": "A realistic first-person 3D open-world night survival horror game set in a mist-covered ghost town and old chapel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
